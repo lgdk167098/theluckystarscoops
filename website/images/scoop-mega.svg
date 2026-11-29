@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="mega-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C77DFF" />
+      <stop offset="100%" stop-color="#7B2CBF" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="240" rx="16" fill="#F8F0FC" />
+  
+  <g transform="translate(150, 140)">
+    <!-- Shadow -->
+    <ellipse cx="0" cy="58" rx="115" ry="25" fill="#E2D4EA" opacity="0.8" />
+    
+    <!-- Big Bowl -->
+    <path d="M -105 -5 C -105 75, 105 75, 105 -5 Z" fill="#FFFFFF" stroke="#9D4EDD" stroke-width="3" />
+    <ellipse cx="0" cy="-5" rx="105" ry="26" fill="#E0AAFF" opacity="0.6" />
+
+    <!-- JUMBO Squishy (Huge Strawberry Shortcake on top) -->
+    <g transform="translate(25, -55) rotate(8)">
+      <!-- Cake slice -->
+      <polygon points="-35,25 35,25 0,-25" fill="#FFEAA7" />
+      <!-- Strawberry icing -->
+      <path d="M -37 18 Q -20 28 -5 18 Q 10 28 25 18 Q 38 25 35 15 L 0 -25 Z" fill="#FF758F" />
+      <!-- Strawberry fruit on top -->
+      <ellipse cx="0" cy="-26" rx="10" ry="12" fill="#D90429" />
+      <polygon points="-4,-37 0,-32 4,-37 0,-34" fill="#52B788" />
+      <!-- Cute sleepy face on cake -->
+      <path d="M -12 2 Q -8 -2 -4 2" stroke="#333" stroke-width="2" fill="none" />
+      <path d="M 4 2 Q 8 -2 12 2" stroke="#333" stroke-width="2" fill="none" />
+      <ellipse cx="-14" cy="6" rx="4" ry="2" fill="#FF85A1" />
+      <ellipse cx="14" cy="6" rx="4" ry="2" fill="#FF85A1" />
+    </g>
+
+    <!-- Adorable squishy pile overflowing -->
+    <!-- Mochi Cat -->
+    <g transform="translate(-45, -35) rotate(-15)">
+      <ellipse cx="0" cy="0" rx="26" ry="20" fill="#FFCAD4" />
+      <polygon points="-16,-12 -22,-24 -6,-16" fill="#FFCAD4" />
+      <polygon points="6,-16 22,-24 16,-12" fill="#FFCAD4" />
+      <circle cx="-8" cy="-2" r="2.5" fill="#333" />
+      <circle cx="8" cy="-2" r="2.5" fill="#333" />
+      <path d="M -3 3 Q 0 6 3 3" stroke="#333" stroke-width="1.5" fill="none" />
+    </g>
+
+    <!-- Galaxy Star squishy -->
+    <polygon points="-75,-5 -68,10 -52,12 -65,22 -61,38 -75,28 -89,38 -85,22 -98,12 -82,10" fill="#90E0EF" />
+
+    <!-- 2 Mystery Gashapon balls -->
+    <g transform="translate(-10, 15)">
+      <circle cx="-40" cy="0" r="14" fill="#FF006E" />
+      <path d="M -54 0 A 14 14 0 0 0 -26 0 Z" fill="#FFF" />
+      <line x1="-54" y1="0" x2="-26" y2="0" stroke="#FF006E" stroke-width="1.5" />
+      
+      <circle cx="45" cy="5" r="13" fill="#3A86FF" />
+      <path d="M 32 5 A 13 13 0 0 0 58 5 Z" fill="#FFF" />
+      <line x1="32" y1="5" x2="58" y2="5" stroke="#3A86FF" stroke-width="1.5" />
+    </g>
+
+    <!-- Mini smiling dumplings & mochis in front -->
+    <ellipse cx="0" cy="22" rx="20" ry="14" fill="#FFF3B0" />
+    <circle cx="-6" cy="20" r="2" fill="#333" />
+    <circle cx="6" cy="20" r="2" fill="#333" />
+    <path d="M -2 24 Q 0 27 2 24" stroke="#333" stroke-width="1.5" fill="none" />
+  </g>
+
+  <!-- Mega Badge -->
+  <g transform="translate(150, 30)">
+    <rect x="-85" y="-14" width="170" height="28" rx="14" fill="#7B2CBF" />
+    <text x="0" y="5" font-family="'Nunito', sans-serif" font-weight="900" font-size="12" fill="#FFF" text-anchor="middle">💖 3 SCOOPS + JUMBO CAKE</text>
+  </g>
+</svg>

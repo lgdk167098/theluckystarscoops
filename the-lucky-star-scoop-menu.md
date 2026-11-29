@@ -1,0 +1,26 @@
+
+green dinosaur = make your own cute food diner
+lizzard = eyeliner
+gray owl = bath bomb princess style
+green owl = bath bomb
+horse = cross fidget
+rhino = clicker
+squirrel = two mini breads or dessert charm
+bear = cute animal in a bag
+pink cat = paper game
+yelloq cat = potion with animal
+purple alien = nail polish
+green alien = headband
+axolotl = labubu notebook
+bunny = chocolate notebook
+whale = fluffy animal pen
+hedgehog = sticky note animal
+dog = pop up pen
+green dinosaur = taba food squishy
+sloth = cute hair brush
+panda = dumpling figurine
+elephant = hand cream
+capybara = cute mechanical eraser
+hippo = blind box
+koala = keychain with animal
+spider = cube squishy

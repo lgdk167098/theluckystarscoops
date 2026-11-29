@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lucky Star Scoop | Cute Kawaii Things</title>
+  <meta name="description" content="Experience The Lucky Star Scoop! Sparkling kawaii stars, galactic mochis, and sweet surprises scooped fresh for you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-purple" id="top">
+
+  <!-- Randomly Placed Purple Background Stars -->
+  <div class="bg-stars" id="bg-stars" aria-hidden="true"></div>
+
+  <!-- Main Sticky Header (SqueezeLuck Middle-Center Arrangement) -->
+  <header class="site-header" id="site-header">
+    <div class="header-container">
+
+      <!-- Left: USA Flag, Menu Button & Star -->
+      <div class="header-left">
+        <span class="header-flag" role="img" aria-label="United States" title="United States">
+          <svg viewBox="0 0 24 16" aria-hidden="true">
+            <rect width="24" height="16" fill="#ffffff"/>
+            <g fill="#b22234">
+              <rect y="0" width="24" height="1.231"/>
+              <rect y="2.462" width="24" height="1.231"/>
+              <rect y="4.923" width="24" height="1.231"/>
+              <rect y="7.385" width="24" height="1.231"/>
+              <rect y="9.846" width="24" height="1.231"/>
+              <rect y="12.308" width="24" height="1.231"/>
+              <rect y="14.769" width="24" height="1.231"/>
+            </g>
+            <rect width="10.4" height="8.615" fill="#3c3b6e"/>
+            <g fill="#ffffff">
+              <circle cx="1.7" cy="1.5" r="0.5"/>
+              <circle cx="4.0" cy="1.5" r="0.5"/>
+              <circle cx="6.3" cy="1.5" r="0.5"/>
+              <circle cx="8.6" cy="1.5" r="0.5"/>
+              <circle cx="2.85" cy="2.9" r="0.5"/>
+              <circle cx="5.15" cy="2.9" r="0.5"/>
+              <circle cx="7.45" cy="2.9" r="0.5"/>
+              <circle cx="1.7" cy="4.3" r="0.5"/>
+              <circle cx="4.0" cy="4.3" r="0.5"/>
+              <circle cx="6.3" cy="4.3" r="0.5"/>
+              <circle cx="8.6" cy="4.3" r="0.5"/>
+              <circle cx="2.85" cy="5.7" r="0.5"/>
+              <circle cx="5.15" cy="5.7" r="0.5"/>
+              <circle cx="7.45" cy="5.7" r="0.5"/>
+              <circle cx="1.7" cy="7.1" r="0.5"/>
+              <circle cx="4.0" cy="7.1" r="0.5"/>
+              <circle cx="6.3" cy="7.1" r="0.5"/>
+              <circle cx="8.6" cy="7.1" r="0.5"/>
+            </g>
+          </svg>
+        </span>
+        <button type="button" class="header-icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <span class="header-star" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.2l2.92 6.26 6.88.88-5.06 4.76 1.28 6.84L12 17.62l-6.02 3.32 1.28-6.84L2.2 9.34l6.88-.88L12 2.2z"/>
+          </svg>
+        </span>
+      </div>
+
+      <!-- Center: Brand Logo & Title -->
+      <div class="header-center">
+        <a href="#top" class="header-brand">
+          <img src="images/logo-star-scoop.svg" alt="The Lucky Star Scoop Logo">
+          <span>The Lucky Star Scoop</span>
+        </a>
+      </div>
+
+      <!-- Right: Star, Search Modal Trigger & Basket Icon -->
+      <div class="header-icons">
+        <span class="header-star" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.2l2.92 6.26 6.88.88-5.06 4.76 1.28 6.84L12 17.62l-6.02 3.32 1.28-6.84L2.2 9.34l6.88-.88L12 2.2z"/>
+          </svg>
+        </span>
+        <button type="button" class="header-icon-btn" id="search-modal-open" aria-label="Search catalog" aria-expanded="false" aria-controls="search-modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="header-icon-btn nav-cart-btn" id="nav-cart-btn" aria-label="Open shopping basket">
+          <svg class="nav-cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count-badge" id="nav-cart-count">0</span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Slide-Down Predictive Search Bar Modal (SqueezeLuck Style) -->
+    <div class="search-modal" id="search-modal" aria-hidden="true">
+      <div class="search-modal-inner">
+        <div class="nav-search-wrapper" id="nav-search-container">
+          <div class="search-input-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="nav-search-input" placeholder="Search star scoops, prices, or add-ons..." autocomplete="off" aria-label="Search catalog items">
+            <button type="button" class="search-clear-btn" id="search-clear-btn" aria-label="Clear search" style="display: none;">&times;</button>
+          </div>
+          <div class="search-results-dropdown" id="search-results-dropdown" style="display: none;">
+            <!-- Dynamically populated via script.js -->
+          </div>
+        </div>
+        <button type="button" class="search-modal-close" id="search-modal-close" aria-label="Close search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Out Menu Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-menu-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <span>Menu</span>
+      <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-drawer-nav">
+      <a href="#catalog" class="mobile-nav-link">Star Catalog</a>
+      <details class="mobile-nav-details">
+        <summary class="mobile-nav-link">Packages</summary>
+        <div class="mobile-nav-sublinks">
+          <a href="#catalog" class="mobile-nav-sublink">All Star Scoops</a>
+          <a href="#product-star-scoop-1" class="mobile-nav-sublink" data-jump-product="product-star-scoop-1">1 Lucky Star Scoop ($20)</a>
+          <a href="#product-star-scoop-2" class="mobile-nav-sublink" data-jump-product="product-star-scoop-2">2 Lucky Star Scoops ($40)</a>
+          <a href="#product-star-scoop-3" class="mobile-nav-sublink" data-jump-product="product-star-scoop-3">3 Lucky Star Scoops ($60)</a>
+          <a href="#product-star-scoop-4" class="mobile-nav-sublink" data-jump-product="product-star-scoop-4">4 Lucky Star Scoops ($80)</a>
+          <a href="#product-star-scoop-5" class="mobile-nav-sublink" data-jump-product="product-star-scoop-5">5 Lucky Star Scoops ($100)</a>
+          <a href="#product-star-scoop-6" class="mobile-nav-sublink" data-jump-product="product-star-scoop-6">6 Lucky Star Scoops ($120)</a>
+        </div>
+      </details>
+      <a href="#order-builder" class="mobile-nav-link">Order Builder</a>
+      <a href="#order" class="mobile-nav-link">How to Order</a>
+      <a href="#faq" class="mobile-nav-link">FAQ</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- Hero Slideshow Carousel (SqueezeLuck Style, Super Light Lavender Theme) -->
+    <section class="hero-slideshow" id="hero-carousel" aria-roledescription="Carousel" aria-label="Featured Lucky Star Scoop Highlights">
+      <div class="slideshow-viewport">
+        <div class="slideshow-track" id="slideshow-track">
+
+          <!-- Slide 1: Signature Lucky Star Scoop Box -->
+          <article class="slideshow-slide is-active" role="group" aria-roledescription="Slide" aria-label="1 of 4">
+            <div class="slide-inner slide-theme-lavender">
+              <div class="slide-content">
+                <span class="slide-pill">✨ Cute Kawaii Surprises</span>
+                <h1>The Lucky Star Scoop</h1>
+                <div class="slide-actions">
+                  <a href="#catalog" class="slide-btn-primary">Shop Star Scoops</a>
+                </div>
+              </div>
+              <div class="slide-media">
+                <div class="slide-media-frame">
+                  <img src="images/the-lucky-star-scoop-box.jpeg" alt="The Lucky Star Scoop Box">
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2: Cat Jumping Stars Video -->
+          <article class="slideshow-slide" role="group" aria-roledescription="Slide" aria-label="2 of 4">
+            <div class="slide-inner slide-inner-video slide-theme-lilac">
+              <div class="slide-content">
+                <h2>Starlight Kawaii Magic</h2>
+                <div class="slide-actions">
+                  <a href="#catalog" class="slide-btn-primary">Shop Star Scoops</a>
+                </div>
+              </div>
+              <div class="slide-media">
+                <div class="slide-media-frame slide-media-video">
+                  <video id="hero-carousel-video" src="assets/cat-jumping-stars.mp4" autoplay muted loop playsinline preload="auto" aria-label="Cute cat jumping through stars animation"></video>
+                  <button type="button" class="video-sound-btn" id="hero-video-sound-btn" aria-label="Mute video" title="Mute video" aria-pressed="true">
+                    <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                    </svg>
+                    <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <line x1="22" y1="9" x2="16" y2="15"></line>
+                      <line x1="16" y1="9" x2="22" y2="15"></line>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3: Scoop Packages 1 to 6 -->
+          <article class="slideshow-slide" role="group" aria-roledescription="Slide" aria-label="3 of 4">
+            <div class="slide-inner slide-theme-lavender">
+              <div class="slide-content">
+                <span class="slide-pill">🌟 Pick Your Size</span>
+                <h2>1 to 6 Lucky Star Scoops</h2>
+                <div class="slide-actions">
+                  <a href="#catalog" class="slide-btn-primary">Explore Scoop Menu</a>
+                  <a href="#product-star-scoop-3" class="slide-btn-secondary" data-jump-product="product-star-scoop-3">Popular: 3 Scoops</a>
+                </div>
+              </div>
+              <div class="slide-media">
+                <div class="slide-media-frame">
+                  <img src="assets/cat-no-orders-too-big.jpeg" alt="Cute kawaii cat — no orders too big">
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 4: Packing Video Add-On & Venmo Checkout -->
+          <article class="slideshow-slide" role="group" aria-roledescription="Slide" aria-label="4 of 4">
+            <div class="slide-inner slide-theme-mist">
+              <div class="slide-content">
+                <span class="slide-pill">🎥 Optional Add-On</span>
+                <h2>Packing Video &amp; Easy Venmo</h2>
+                <div class="slide-actions">
+                  <a href="#order-builder" class="slide-btn-primary">Open Order Calculator</a>
+                  <a href="#order" class="slide-btn-secondary">How to Order</a>
+                </div>
+              </div>
+              <div class="slide-media">
+                <div class="slide-media-frame">
+                  <img src="assets/cat-packing.jpeg" alt="Cute kawaii cat — we send your packing videos straight to you">
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Slideshow Controls Bar (Prev / Dots / Next / Autoplay Toggle — SqueezeLuck Layout) -->
+      <div class="slideshow-controls">
+        <button type="button" class="slider-btn slider-btn-prev" id="carousel-prev" aria-label="Previous slide">
+          <svg viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path>
+          </svg>
+        </button>
+
+        <div class="slider-dots" role="tablist" aria-label="Slide pagination">
+          <button type="button" class="slider-dot is-active" data-slide-index="0" aria-label="Load slide 1 of 4" aria-selected="true"></button>
+          <button type="button" class="slider-dot" data-slide-index="1" aria-label="Load slide 2 of 4" aria-selected="false"></button>
+          <button type="button" class="slider-dot" data-slide-index="2" aria-label="Load slide 3 of 4" aria-selected="false"></button>
+          <button type="button" class="slider-dot" data-slide-index="3" aria-label="Load slide 4 of 4" aria-selected="false"></button>
+        </div>
+
+        <button type="button" class="slider-btn slider-btn-next" id="carousel-next" aria-label="Next slide">
+          <svg viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path>
+          </svg>
+        </button>
+
+        <span class="controls-divider" aria-hidden="true"></span>
+
+        <button type="button" class="slider-btn slider-autoplay-btn" id="carousel-autoplay" aria-label="Pause slideshow" aria-pressed="false">
+          <svg class="icon-pause" viewBox="0 0 8 12" fill="none" aria-hidden="true">
+            <path d="M1.2 0C.537 0 0 .537 0 1.2v9.6c0 .663.537 1.2 1.2 1.2s1.2-.537 1.2-1.2V1.2C2.4.537 1.863 0 1.2 0zm5.6 0C6.137 0 5.6.537 5.6 1.2v9.6c0 .663.537 1.2 1.2 1.2S8 11.463 8 10.8V1.2C8 .537 7.463 0 6.8 0z" fill="currentColor"></path>
+          </svg>
+          <svg class="icon-play" viewBox="0 0 10 12" fill="none" aria-hidden="true">
+            <path d="M1.5 1.15v9.7c0 .63.7 1.01 1.23.67l7.52-4.85a.8.8 0 0 0 0-1.34L2.73.48A.8.8 0 0 0 1.5 1.15z" fill="currentColor"></path>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <div class="container" id="catalog">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">Lucky Star Scoop Menu &amp; Catalog</h2>
+          <p class="section-subtitle">Choose your favorite star scoop size!</p>
+        </div>
+        <!-- Mobile Carousel Controls (visible on small screens) -->
+        <div class="catalog-slider-controls" aria-label="Catalog carousel controls">
+          <button type="button" class="catalog-slider-btn" id="catalog-prev" aria-label="Previous products">&lsaquo;</button>
+          <span class="catalog-slider-counter" id="catalog-counter">1 / 6</span>
+          <button type="button" class="catalog-slider-btn" id="catalog-next" aria-label="Next products">&rsaquo;</button>
+        </div>
+      </div>
+
+      <!-- Product Grid / Mobile Carousel -->
+      <div class="catalog-grid" id="catalog-grid">
+
+        <!-- Item 1: 1 Lucky Star Scoop -->
+        <div class="product-card" data-category="tiers" id="product-star-scoop-1">
+          <div class="product-media">
+            <img src="images/the-lucky-star-scoop-box.jpeg" alt="1 Lucky Star Scoop">
+          </div>
+          <h3>1 Lucky Star Scoop</h3>
+          <div class="price-row">
+            <span class="price">$20</span>
+            <span class="price-note">(1 Star Scoop)</span>
+          </div>
+          <button class="buy-btn" data-select-tier="star-1">Add to Cart</button>
+        </div>
+
+        <!-- Item 2: 2 Lucky Star Scoops -->
+        <div class="product-card" data-category="tiers" id="product-star-scoop-2">
+          <div class="product-media">
+            <img src="images/the-lucky-star-scoop-box.jpeg" alt="2 Lucky Star Scoops">
+          </div>
+          <h3>2 Lucky Star Scoops</h3>
+          <div class="price-row">
+            <span class="price">$40</span>
+            <span class="price-note">(2 Star Scoops)</span>
+          </div>
+          <button class="buy-btn" data-select-tier="star-2">Add to Cart</button>
+        </div>
+
+        <!-- Item 3: 3 Lucky Star Scoops -->
+        <div class="product-card" data-category="tiers" id="product-star-scoop-3">
+          <div class="product-media">
+            <img src="images/the-lucky-star-scoop-box.jpeg" alt="3 Lucky Star Scoops">
+          </div>
+          <h3>3 Lucky Star Scoops</h3>
+          <div class="price-row">
+            <span class="price">$60</span>
+            <span class="price-note">(3 Star Scoops)</span>
+          </div>
+          <button class="buy-btn" data-select-tier="star-3">Add to Cart</button>
+        </div>
+
+        <!-- Item 4: 4 Lucky Star Scoops -->
+        <div class="product-card" data-category="tiers" id="product-star-scoop-4">
+          <div class="product-media">
+            <img src="images/the-lucky-star-scoop-box.jpeg" alt="4 Lucky Star Scoops">
+          </div>
+          <h3>4 Lucky Star Scoops</h3>
+          <div class="price-row">
+            <span class="price">$80</span>
+            <span class="price-note">(4 Star Scoops)</span>
+          </div>
+          <button class="buy-btn" data-select-tier="star-4">Add to Cart</button>
+        </div>
+
+        <!-- Item 5: 5 Lucky Star Scoops -->
+        <div class="product-card" data-category="tiers" id="product-star-scoop-5">
+          <div class="product-media">
+            <img src="images/the-lucky-star-scoop-box.jpeg" alt="5 Lucky Star Scoops">
+          </div>
+          <h3>5 Lucky Star Scoops</h3>
+          <div class="price-row">
+            <span class="price">$100</span>
+            <span class="price-note">(5 Star Scoops)</span>
+          </div>
+          <button class="buy-btn" data-select-tier="star-5">Add to Cart</button>
+        </div>
+
+        <!-- Item 6: 6 Lucky Star Scoops -->
+        <div class="product-card" data-category="tiers" id="product-star-scoop-6">
+          <div class="product-media">
+            <img src="images/the-lucky-star-scoop-box.jpeg" alt="6 Lucky Star Scoops">
+          </div>
+          <h3>6 Lucky Star Scoops</h3>
+          <div class="price-row">
+            <span class="price">$120</span>
+            <span class="price-note">(6 Star Scoops)</span>
+          </div>
+          <button class="buy-btn" data-select-tier="star-6">Add to Cart</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Interactive Order Builder & Calculator -->
+    <div class="container" id="order-builder">
+      <div class="order-builder-card">
+        <h2 class="section-title" style="margin-bottom: 8px;">Order Calculator &amp; Note Generator</h2>
+        <p class="section-subtitle">Add one or more star scoop packages to your basket to automatically calculate your total and format your Venmo memo!</p>
+
+        <div class="order-builder-grid">
+          <!-- Form Controls -->
+          <div class="order-builder-form-col">
+            <div class="form-group">
+              <label for="order-tier-select">Add a Lucky Star Scoop Package:</label>
+              <select id="order-tier-select" class="form-control">
+                <option value="" data-price="0" selected>-- Select a Star Scoop to add --</option>
+                <option value="star-1" data-price="20">1 Lucky Star Scoop - $20.00</option>
+                <option value="star-2" data-price="40">2 Lucky Star Scoops - $40.00</option>
+                <option value="star-3" data-price="60">3 Lucky Star Scoops - $60.00</option>
+                <option value="star-4" data-price="80">4 Lucky Star Scoops - $80.00</option>
+                <option value="star-5" data-price="100">5 Lucky Star Scoops - $100.00</option>
+                <option value="star-6" data-price="120">6 Lucky Star Scoops - $120.00</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-name">Your Name:</label>
+              <input type="text" id="customer-name" class="form-control" placeholder="Enter your full name...">
+            </div>
+
+            <div class="form-group">
+              <label>Fun Add-ons &amp; Upgrades:</label>
+              <div class="options-list">
+                <label class="custom-checkbox">
+                  <input type="checkbox" id="addon-video">
+                  <span><strong>$1 extra we send you a video of packaging your Cute Kawaii Lucky Scoop order.</strong></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="order-accent-banner purple">
+              Lucky Star Scoop
+            </div>
+          </div>
+
+          <!-- Receipt & Venmo Note Preview -->
+          <div class="order-summary-box">
+            <div>
+              <div class="order-summary-header">
+                <h3 class="order-summary-title">Order Breakdown</h3>
+                <button type="button" class="clear-cart-btn" id="btn-clear-cart" style="display: none;">Clear Basket</button>
+              </div>
+              <ul class="order-receipt" id="order-receipt-list">
+                <!-- Dynamically populated via script.js -->
+              </ul>
+
+              <label class="memo-label" for="venmo-memo-display">
+                Generated Venmo Payment Note:
+              </label>
+              <div class="memo-preview-box" id="venmo-memo-display">
+                <!-- Dynamically populated via script.js -->
+              </div>
+            </div>
+
+            <div>
+              <button type="button" class="buy-btn" id="btn-copy-memo" style="margin-bottom: 8px;">
+                📋 Copy Order Note for Venmo
+              </button>
+              <a href="https://venmo.com/u/my3dprintshop" target="_blank" rel="noopener noreferrer" class="buy-btn primary">
+                💸 Open Venmo &amp; Pay Now
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- How to Order Section -->
+    <div class="container" id="order">
+      <h2 class="section-title">How to Order</h2>
+
+      <div class="order-card">
+        <table class="order-table">
+          <tr>
+            <td class="image-col">
+              <img src="images/venmo-qrcode.jpeg" alt="Venmo QR Code @my3dprintshop">
+            </td>
+            <td class="text-col">
+              <h3>Pay with Venmo</h3>
+              <p>
+                The Lucky Star Scoop takes orders directly via <span class="highlight">Venmo @my3dprintshop
+                  <a href="https://venmo.com/u/my3dprintshop" target="_blank" rel="noopener noreferrer" class="venmo-btn">
+                    Pay here with Venmo
+                  </a>
+                </span>.
+                <br><br>
+                In the Venmo comment section, please include:
+                <strong>your scoop choice, full name, email</strong>, and <strong>shipping address</strong>.
+              </p>
+            </td>
+          </tr>
+        </table>
+
+        <!-- 4 Easy Steps Breakdown -->
+        <div class="order-steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h4>Pick Your Star Scoop</h4>
+            <p>Choose your star scoop package from the catalog.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h4>Submit Payment</h4>
+            <p>Send payment via Venmo @my3dprintshop with your address and star scoop choice.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">3</span>
+            <h4>Fresh Scoop &amp; Pack</h4>
+            <p>We scoop your celestial order fresh from our star bin and pack extra Kawaii surprises!</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number">4</span>
+            <h4>Delivered to You</h4>
+            <p>Your order is carefully packaged and shipped fast right to your doorstep with tracking!</p>
+          </div>
+          <div class="order-social-slot">
+            <p class="order-social-note">Follow us on Facebook</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="container" id="faq">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+
+      <div class="faq-list">
+        <div class="faq-card">
+          <div class="faq-question">1) What is a Lucky Star Scoop?</div>
+          <div class="faq-answer">
+            A lucky scoop is an exciting mystery experience! We dip our oversized scooper into our giant collection bin packed with hundreds of kawaii mochi charms, cute stars, and mystery surprises. Every scoop is unique and full of surprise cuteness!
+          </div>
+        </div>
+
+        <div class="faq-card">
+          <div class="faq-question">2) Where do we ship?</div>
+          <div class="faq-answer">
+            We ship to continental United States only.
+          </div>
+        </div>
+
+        <div class="faq-card">
+          <div class="faq-question">3) How long does it take to pack and ship?</div>
+          <div class="faq-answer">
+            We pack orders within 1 to 6 business days. Domestic shipping typically takes 2-4 days, and you will receive tracking confirmation right to your email.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- The Lucky Star Scoop Menu Section -->
+    <div class="container" id="scoop-menu">
+      <h2 class="section-title">The Lucky Star Scoop Menu</h2>
+
+      <div class="scoop-menu-card">
+        <ul class="scoop-menu-list">
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Green dinosaur</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Make your own cute food diner</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Lizard</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Eyeliner</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Gray owl</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Bath bomb princess style</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Green owl</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Bath bomb</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Horse</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Cross fidget</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Rhino</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Clicker</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Squirrel</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Two mini breads or dessert charm</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Bear</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Cute animal in a bag</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Pink cat</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Paper game</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Yellow cat</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Potion with animal</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Purple alien</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Nail polish</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Green alien</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Headband</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Axolotl</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Labubu notebook</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Bunny</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Chocolate notebook</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Whale</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Fluffy animal pen</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Hedgehog</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Sticky note animal</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Dog</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Pop up pen</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Green dinosaur</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Taba food squishy</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Sloth</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Cute hair brush</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Panda</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Dumpling figurine</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Elephant</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Hand cream</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Capybara</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Cute mechanical eraser</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Hippo</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Blind box</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Koala</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Keychain with animal</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Spider</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Cube squishy</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Heart</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">Secret edition</span>
+          </li>
+          <li class="scoop-menu-row">
+            <span class="scoop-menu-item">Candy cane</span>
+            <span class="scoop-menu-eq" aria-hidden="true">=</span>
+            <span class="scoop-menu-desc">2 extra mystery surprises</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-socials">
+      <a href="https://venmo.com/u/my3dprintshop" target="_blank" rel="noopener noreferrer">💸 Venmo @my3dprintshop</a>
+      <a href="mailto:luckystarscoops@buymyluckyscoop.com">✉️ Email Support</a>
+    </div>
+    <p>&copy; 2026 The Lucky Star Scoop. All Rights Reserved. Contact: luckystarscoops@buymyluckyscoop.com</p>
+  </footer>
+
+  <!-- Sticky Email Link (Bottom Right Corner) -->
+  <a href="mailto:luckystarscoops@buymyluckyscoop.com" class="sticky-email-btn" aria-label="Email Us: luckystarscoops@buymyluckyscoop.com" title="Email Us: luckystarscoops@buymyluckyscoop.com">
+    <span class="email-tooltip">Email: luckystarscoops@buymyluckyscoop.com</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+      <polyline points="22,6 12,13 2,6"></polyline>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
