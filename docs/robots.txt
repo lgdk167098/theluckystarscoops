@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theluckystarscoop.com/sitemap.xml
