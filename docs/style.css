@@ -2255,6 +2255,13 @@ footer .footer-socials a:hover {
 }
 
 @media (max-width: 768px) {
+  .header-star,
+  .header-brand img,
+  #search-modal-open,
+  #search-modal {
+    display: none;
+  }
+
   .order-builder-grid {
     grid-template-columns: 1fr;
   }
@@ -2320,10 +2327,6 @@ footer .footer-socials a:hover {
     font-size: 1.2rem;
   }
 
-  .header-brand img {
-    height: 36px;
-  }
-
   .catalog-slider-controls {
     display: flex;
   }
@@ -2343,7 +2346,7 @@ footer .footer-socials a:hover {
   }
 
   .catalog-grid .product-card {
-    flex: 0 0 84%;
-    scroll-snap-align: center;
+    flex: 0 0 100%;
+    scroll-snap-align: start;
   }
 }
